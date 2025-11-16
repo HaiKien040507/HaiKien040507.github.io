@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Trang chủ</title>
+    <style>
+        body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+            background: linear-gradient(135deg, #89f7fe, #66a6ff);
+            overflow: hidden;
+        }
+
+        h1 {
+            text-align: center;
+            color: white;
+            margin-top: 40px;
+            font-size: 48px;
+            text-shadow: 0 4px 10px rgba(0, 0, 0, 0.3);
+            animation: fadeIn 2s ease;
+        }
+
+        .container {
+            display: flex;
+            justify-content: center;
+            gap: 40px;
+            margin-top: 80px;
+            animation: slideUp 1.4s ease;
+        }
+
+        .card {
+            width: 260px;
+            height: 160px;
+            background: white;
+            border-radius: 20px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 26px;
+            font-weight: bold;
+            cursor: pointer;
+            box-shadow: 0 8px 16px rgba(0,0,0,0.2);
+            transition: transform 0.3s, box-shadow 0.3s;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .card:hover {
+            transform: scale(1.08);
+            box-shadow: 0 12px 25px rgba(0,0,0,0.3);
+        }
+
+        .bubble {
+            position: absolute;
+            bottom: -20px;
+            width: 12px;
+            height: 12px;
+            background: rgba(255,255,255,0.8);
+            border-radius: 50%;
+            animation: bubble 3s infinite ease-in;
+        }
+
+        @keyframes bubble {
+            0% { transform: translateY(0) scale(1); opacity: 1; }
+            100% { transform: translateY(-180px) scale(1.8); opacity: 0; }
+        }
+
+        @keyframes fadeIn {
+            from { opacity: 0; transform: translateY(-20px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+
+        @keyframes slideUp {
+            from { opacity: 0; transform: translateY(40px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+
+        a {
+            text-decoration: none;
+            color: inherit;
+        }
+    </style>
+</head>
+<body>
+
+    <h1>Chọn trang</h1>
+
+    <div class="container">
+        <a href="cv/cv.html">
+            <div class="card">
+                CV Cá Nhân
+                <div class="bubble" style="left: 40px; animation-delay: 0.2s;"></div>
+                <div class="bubble" style="left: 100px; animation-delay: 0.5s;"></div>
+                <div class="bubble" style="left: 160px; animation-delay: 0.1s;"></div>
+            </div>
+        </a>
+        
+        <a href="newhc/hocaex.html">
+            <div class="card">
+                Hồ Cá
+                <div class="bubble" style="left: 60px; animation-delay: 0.3s;"></div>
+                <div class="bubble" style="left: 120px; animation-delay: 0.6s;"></div>
+                <div class="bubble" style="left: 180px; animation-delay: 0.1s;"></div>
+            </div>
+        </a>
+    </div>
+
+</body>
+</html>

@@ -1,0 +1,230 @@
+body {
+    margin: 0;
+    overflow: hidden;
+    background-color: #0077be;
+}
+
+.aquarium {
+    position: relative;
+    width: 100vw;
+    height: 100vh;
+    overflow: hidden;
+}
+
+/* --- NỀN --- */
+.background {
+    position: absolute;
+    width: 100%;
+    height: 100%;
+    background-size: cover;
+    opacity: 0.9;
+    animation: slideUp 1.4s ease;
+}
+
+@keyframes swim-background {
+    from { transform: translateX(0); }
+    to { transform: translateX(-50%); }
+}
+.shark, .turtle, .fish1, .fish2, .fish3 {
+    position: absolute;
+    background-size: contain;
+    background-repeat: no-repeat;
+    transform-origin: center center; 
+}
+
+
+.shark {
+    width: 280px;
+    height: 150px;
+    animation: move-shark var(--shark-speed, 12s) ease-in-out infinite;
+}
+
+@keyframes move-shark {
+    0%   { top: 70%; left: 10%; transform: scaleX(1); }
+    25%  { top: 40%; left: 35%; transform: scaleX(1); }
+    49%  { top: 25%; left: 70%; transform: scaleX(1); }
+    50%  { top: 25%; left: 70%; transform: scaleX(-1); }
+    75%  { top: 55%; left: 35%; transform: scaleX(-1); }
+    99%  { top: 70%; left: 10%; transform: scaleX(-1); }
+    100% { top: 70%; left: 10%; transform: scaleX(1); }
+}
+
+
+.turtle {
+    width: 180px;
+    height: 120px;
+    animation: move-turtle var(--turtle-speed, 35s) ease-in-out infinite;
+    opacity: 0.9;
+}
+
+@keyframes move-turtle {
+    0%   { top: 70%; left: 10%; transform: scaleX(1); }
+    25%  { top: 55%; left: 40%; transform: scaleX(1); }
+    49%  { top: 40%; left: 80%; transform: scaleX(1); }
+    50%  { top: 40%; left: 80%; transform: scaleX(-1); }
+    75%  { top: 65%; left: 40%; transform: scaleX(-1); }
+    99%  { top: 70%; left: 10%; transform: scaleX(-1); }
+    100% { top: 70%; left: 10%; transform: scaleX(1); }
+}
+
+.fish1 {
+    width: 120px;
+    height: 80px;
+    animation: move-fish1 var(--fish1-speed, 20s) ease-in-out infinite;
+}
+
+@keyframes move-fish1 {
+    0%   { top: 20%; left: 5%; transform: scaleX(1); }
+    30%  { top: 70%; left: 45%; transform: scaleX(1); }
+    49%  { top: 35%; left: 85%; transform: scaleX(1); }
+    50%  { top: 35%; left: 85%; transform: scaleX(-1); }
+    75%  { top: 70%; left: 45%; transform: scaleX(-1); }
+    99%  { top: 25%; left: 5%; transform: scaleX(-1); }
+    100% { top: 25%; left: 5%; transform: scaleX(1); }
+}
+
+.fish2 {
+    position: relative;
+    animation-name: move-fish2 ;
+    animation-play-state: running; 
+    animation-iteration-count: infinite ;
+    animation-timing-function: linear;
+    animation-duration: 10s;
+}
+
+@keyframes move-fish2 {
+    0%   { top: 40%; left: 80%; transform: scaleX(1); }
+    25%  { top: 55%; left: 55%; transform: scaleX(1); }
+    49%  { top: 70%; left: 15%; transform: scaleX(1); }
+    50%  { top: 70%; left: 15%; transform: scaleX(-1); }
+    75%  { top: 45%; left: 50%; transform: scaleX(-1); }
+    99%  { top: 40%; left: 80%; transform: scaleX(-1); }
+    100% { top: 40%; left: 80%; transform: scaleX(1); }
+}
+.fish3 {
+    width: 80px;
+    height: 50px;
+    animation: move-fish3 var(--fish3-speed, 14s) linear infinite;
+    opacity: 0.85;
+}
+
+@keyframes move-fish3 {
+    0%   { top: 10%; left: 5%; transform: scaleX(1); }
+    15%  { top: -5%; left: 25%; transform: scaleX(1); }
+    30%  { top: -15%; left: 30%; transform: scaleX(1); }
+    49%  { top: -20%; left: 50%; transform: scaleX(1); }
+    50%  { top: -20%; left: 50%; transform: scaleX(-1); }
+    75%  { top: -15%; left: 30%; transform: scaleX(-1); }
+    99%  { top: 10%; left: 5%; transform: scaleX(-1); }
+    100% { top: 10%; left: 5%; transform: scaleX(1); }
+}
+.turtle1 {
+    position: absolute;
+    width: 120px;
+    top: 15vh;        /* đường riêng */
+    left: 0;
+    animation: lp1 22s linear infinite;
+    transform-origin: center center;
+}
+
+@keyframes lp1 {
+    0%   {transform: translateX(0) scaleX(1);}
+    49%  {transform: translateX(calc(100vw - 150px)) scaleX(1);}
+    50%  {transform: translateX(calc(100vw - 150px)) scaleX(-1);}
+    100% {transform: translateX(0) scaleX(-1);}
+}
+
+.fish4 {
+    position: absolute;
+    width: 120px;
+    top: 20%;
+    left: 0%;
+    animation: move-fish4 12s linear infinite;
+    transform-origin: center center;
+}
+
+@keyframes move-fish4 {
+    0%   {transform: translateX(0) scaleX(1);}
+    49%  {transform: translateX(calc(100vw - 260px)) scaleX(1);}
+    50%  {transform: translateX(calc(100vw - 260px)) scaleX(-1);}
+    100% {transform: translateX(0) scaleX(-1);}
+}
+.fish6 {
+    position: absolute;
+    width: 100px;
+    animation: move8 18s ease-in-out infinite;
+}
+
+@keyframes move-fish6 {
+    0%   {transform: translate(10vw, 20vh) scaleX(1);}
+    15%  {transform: translate(80vw, 10vh) scaleX(1);}
+    16%  {transform: translate(80vw, 10vh) scaleX(-1);}
+    35%  {transform: translate(60vw, 80vh) scaleX(-1);}
+    36%  {transform: translate(60vw, 80vh) scaleX(1);}
+    60%  {transform: translate(20vw, 70vh) scaleX(1);}
+    61%  {transform: translate(20vw, 70vh) scaleX(-1);}
+    85%  {transform: translate(5vw, 30vh) scaleX(-1);}
+    100% {transform: translate(10vw, 20vh) scaleX(1);}
+}
+.fish7 {
+    position: absolute;
+    width: 100px;
+    top: 75vh;
+    left: 0;
+    animation: lp3 20s linear infinite;
+    transform-origin: center center;
+}
+
+@keyframes lp3 {
+    0%   {transform: translateX(0) scaleX(-1);}
+    49%  {transform: translateX(calc(100vw - 260px)) scaleX(-1);}
+    50%  {transform: translateX(calc(100vw - 260px)) scaleX(1);}
+    100% {transform: translateX(0) scaleX(1);}
+}
+
+.fish8 {
+    position: absolute;
+    width: 130px;
+    animation: move6 26s linear infinite;
+}
+
+@keyframes move6 {
+    0%   {transform: translate(40vw, 0vh) scaleX(-1);}
+    25%  {transform: translate(80vw, 50vh) scaleX(-1);}
+    26%  {transform: translate(80vw, 50vh) scaleX(1);}
+    50%  {transform: translate(40vw, 70vh) scaleX(1);}
+    51%  {transform: translate(40vw, 70vh) scaleX(1);}
+    75%  {transform: translate(5vw, 60vh) scaleX(1);}
+    76%  {transform: translate(5vw, 60vh) scaleX(-1);}
+    100% {transform: translate(40vw, 0vh) scaleX(-1);}
+}
+.nfish {
+    position: absolute;
+    width: 130px;
+    top: 35vh;   
+    left: 0;
+    animation: lp2 20s linear infinite;
+    transform-origin: center center;
+}
+
+@keyframes lp2 {
+    0%   {transform: translateX(0) scaleX(1);}
+    49%  {transform: translateX(calc(100vw - 240px)) scaleX(1);}
+    50%  {transform: translateX(calc(100vw - 240px)) scaleX(-1);}
+    100% {transform: translateX(0) scaleX(-1);}
+}
+.nfish1 {
+    position: absolute;
+    width: 130px;
+    top: 0vh;   
+    left: 0;
+    animation: lp4 25s linear infinite;
+    transform-origin: center center;
+}
+
+@keyframes lp4 {
+    0%   {transform: translateX(0) scaleX(1);}
+    49%  {transform: translateX(calc(100vw - 240px)) scaleX(1);}
+    50%  {transform: translateX(calc(100vw - 240px)) scaleX(-1);}
+    100% {transform: translateX(0) scaleX(-1);}
+}
